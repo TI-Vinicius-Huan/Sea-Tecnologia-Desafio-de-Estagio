@@ -17,7 +17,7 @@ public class User {
     private String password;
     
     // ✅ AGORA usando List<Role> (entidade JPA)
-    @ManyToMany(fetch = FetchType.EAGER, cascade = CascadeType.ALL)
+    @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(
         name = "user_roles",
         joinColumns = @JoinColumn(name = "user_id"),
